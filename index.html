@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="FLIGHT 005 — Five months together.">
+  <title>FLIGHT 005 — Five months together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="FLIGHT 005">FLIGHT<span>005</span></a>
+    <span class="edition">A LITTLE CELEBRATION</span>
+  </header>
+
+  <main>
+    <!-- PANTALLA 1: DEPARTURE -->
+    <section class="page page-departure is-active" id="departure" aria-labelledby="mainTitle">
+      <div class="departure-content">
+        <p class="eyebrow"><span class="status-dot"></span> SPECIAL FLIGHT · 005</p>
+        <h1 id="mainTitle">Five months.<br><span>One lovely journey.</span></h1>
+        <p class="intro">Some of the best journeys begin when you least expect them.</p>
+
+        <div class="flight-card" aria-label="Tarjeta de vuelo">
+          <div class="flight-card-top">
+            <span>BOARDING PASS</span>
+            <span>NO. 005</span>
+          </div>
+          <div class="flight-route">
+            <div class="airport">
+              <span class="field-label">PASSENGER</span>
+              <strong>AMOSHITO</strong>
+            </div>
+            <div class="route-symbol" aria-hidden="true">
+              <span></span><b>✈</b><span></span>
+            </div>
+            <div class="airport airport-right">
+              <span class="field-label">DESTINATION</span>
+              <strong>US TWO</strong>
+            </div>
+          </div>
+          <div class="flight-card-bottom">
+            <span>OCCASION <b>5 MONTHS TOGETHER</b></span>
+            <span>STATUS <b>ON BOARD</b></span>
+          </div>
+        </div>
+
+        <button class="primary-button" id="openMessage">
+          OPEN YOUR MESSAGE <span aria-hidden="true">↗</span>
+        </button>
+        <p class="micro-copy">PLEASE FASTEN YOUR SEATBELT.</p>
+      </div>
+
+      <div class="sky-illustration" aria-hidden="true">
+        <div class="sun-glow"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="cloud cloud-three"></div>
+        <svg class="airplane" viewBox="0 0 520 250" role="img" aria-label="Ilustración de avión de pasajeros despegando">
+          <path class="plane-shadow" d="M42 148 C145 143 190 136 238 119 L304 65 Q316 55 326 63 L292 121 L403 109 Q421 107 432 117 L439 126 L302 151 L263 191 Q253 201 239 196 L254 155 L91 169 Q60 171 42 148Z"/>
+          <path class="plane-body" d="M42 140 C145 135 192 127 238 110 L304 56 Q316 46 326 54 L292 112 L403 100 Q421 98 432 108 L439 117 L302 142 L263 182 Q253 192 239 187 L254 146 L91 161 Q60 163 42 140Z"/>
+          <path class="plane-window" d="M100 137 L226 121" />
+          <path class="plane-detail" d="M55 144 L76 143 M288 119 L302 142" />
+          <circle class="plane-window-dot" cx="117" cy="137" r="2.5"/><circle class="plane-window-dot" cx="134" cy="135" r="2.5"/><circle class="plane-window-dot" cx="151" cy="133" r="2.5"/><circle class="plane-window-dot" cx="168" cy="131" r="2.5"/><circle class="plane-window-dot" cx="185" cy="129" r="2.5"/><circle class="plane-window-dot" cx="202" cy="127" r="2.5"/>
+        </svg>
+        <div class="contrail"></div>
+        <span class="illustration-caption">A NEW CHAPTER IN THE SKY</span>
+      </div>
+
+      <footer class="page-footer">
+        <span>FLIGHT 005</span>
+        <span>EST. FIVE MONTHS AGO</span>
+        <span>01 / 02</span>
+      </footer>
+    </section>
+
+    <!-- PANTALLA 2: ARRIVAL -->
+    <section class="page page-arrival" id="arrival" aria-labelledby="arrivalTitle" aria-hidden="true">
+      <div class="arrival-cloud cloud-arrival-one"></div>
+      <div class="arrival-cloud cloud-arrival-two"></div>
+      <div class="arrival-content">
+        <p class="eyebrow"><span class="status-dot"></span> ARRIVAL · A SPECIAL NOTE</p>
+        <p class="arrival-pretitle">A SMALL MESSAGE FOR YOU</p>
+        <h2 id="arrivalTitle">Happy 5 months,<br><span>Amoshito.</span></h2>
+
+        <div class="message-rule"><span></span><i>✦</i><span></span></div>
+
+        <p class="dedication">
+          Quién diría que una conversación por Instagram terminaría convirtiéndose en este viaje.
+          Gracias por estos cinco meses, por las risas y por cada momento compartido.
+          <br><br>
+          Me gusta el rumbo que estamos tomando. Que todavía nos queden muchos destinos por descubrir.
+        </p>
+
+        <div class="signature">
+          <span>WITH LOVE,</span>
+          <strong>YOUR CO-PILOT.</strong>
+        </div>
+
+        <div class="arrival-plane-wrap" aria-hidden="true">
+          <svg class="arrival-plane" viewBox="0 0 520 250">
+            <path d="M42 140 C145 135 192 127 238 110 L304 56 Q316 46 326 54 L292 112 L403 100 Q421 98 432 108 L439 117 L302 142 L263 182 Q253 192 239 187 L254 146 L91 161 Q60 163 42 140Z"/>
+            <path class="arrival-windows" d="M100 137 L226 121"/>
+          </svg>
+        </div>
+
+        <p class="closing-line">TO BE CONTINUED<span>...</span></p>
+        <button class="text-button" id="backToStart">↶ &nbsp; BACK TO DEPARTURE</button>
+      </div>
+      <footer class="page-footer">
+        <span>FLIGHT 005</span>
+        <span>THE JOURNEY CONTINUES</span>
+        <span>02 / 02</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
